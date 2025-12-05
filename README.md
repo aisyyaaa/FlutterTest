@@ -1,6 +1,6 @@
 # Todo Workflow Demo
 
-Aplikasi Flutter sederhana untuk mengelola todo list dengan tiga layar utama:
+Aplikasi Flutter sederhana untuk mengelola todo list:
 
 1. **Daftar Tugas** – menampilkan progress, daftar tugas, serta tombol tambah.
 2. **Tambah Tugas** – form untuk membuat tugas baru (judul, deskripsi, tanggal).
@@ -8,12 +8,8 @@ Aplikasi Flutter sederhana untuk mengelola todo list dengan tiga layar utama:
 
 ## Menjalankan aplikasi
 
-Pastikan Flutter SDK sudah terpasang, kemudian jalankan perintah berikut di folder ini:
-
 ```bash
-flutter create .       # hanya diperlukan bila folder platform belum ada
+flutter create .
 flutter pub get
 flutter run
 ```
-
-Setelah `flutter run` aktif, kamu bisa mengedit kode dan memakai hot reload (`r`) atau hot restart (`R`) langsung di terminal tanpa menghentikan proses.
